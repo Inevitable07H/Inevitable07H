@@ -2,15 +2,6 @@
 
 <img src="banner.svg" width="100%"/>
 
-<br>
-
-<img src="https://img.shields.io/badge/-TCS_%E2%80%A2_Batch_B47-0D0D0D?style=flat-square&labelColor=0D0D0D&color=FF6B00" height="26"/>
-<img src="https://img.shields.io/badge/-HackerOne-0D0D0D?style=flat-square&labelColor=0D0D0D&color=FF6B00" height="26"/>
-<img src="https://img.shields.io/badge/-IoT_Security-0D0D0D?style=flat-square&labelColor=0D0D0D&color=FF6B00" height="26"/>
-
-</div>
-
-<br>
 
 <div align="center">
 <img src="terminal.svg" width="100%"/>
@@ -42,26 +33,6 @@
 
 </div>
 
-<br>
-
-## &nbsp;📡 Currently Building
-
-<div align="center">
-
-<a href="https://github.com/Inevitable07H/recon-pipeline">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Inevitable07H&repo=recon-pipeline&bg_color=0D0D0D&title_color=FF6B00&icon_color=FF6B00&text_color=FFFFFF&border_color=331100" height="160"/>
-</a>
-<a href="https://github.com/Inevitable07H/secrets-scanner">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Inevitable07H&repo=secrets-scanner&bg_color=0D0D0D&title_color=FF6B00&icon_color=FF6B00&text_color=FFFFFF&border_color=331100" height="160"/>
-</a>
-<br>
-<a href="https://github.com/Inevitable07H/vuln-scanner">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Inevitable07H&repo=vuln-scanner&bg_color=0D0D0D&title_color=FF6B00&icon_color=FF6B00&text_color=FFFFFF&border_color=331100" height="160"/>
-</a>
-
-</div>
-
-<br>
 
 ## &nbsp; Contribution Snake
 
@@ -86,15 +57,6 @@
 
 </div>
 
-<br>
-
-## &nbsp; Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Inevitable07H&theme=onedark&no-frame=true&row=1&column=7&margin-w=8"/>
-</div>
-
-<br>
 
 ## &nbsp; Connect
 
