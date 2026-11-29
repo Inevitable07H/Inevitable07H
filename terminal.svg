@@ -1,0 +1,48 @@
+<svg width="100%" height="260" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <style>
+    .cursor-blink { animation: blink 1s steps(2) infinite; }
+    @keyframes blink { 50% { opacity:0; } }
+  </style>
+</defs>
+
+<rect width="900" height="260" rx="14" fill="#111111" stroke="#331100" stroke-width="2"/>
+
+<!-- title bar -->
+<rect width="900" height="38" rx="14" fill="#1A1A1A"/>
+<rect y="24" width="900" height="14" fill="#1A1A1A"/>
+<circle cx="26" cy="19" r="6" fill="#FF5F56"/>
+<circle cx="46" cy="19" r="6" fill="#FFBD2E"/>
+<circle cx="66" cy="19" r="6" fill="#27C93F"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" fill="#888888">guest@shadow: ~</text>
+
+
+    <text x="40" y="70" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#FF6B00">guest@shadow</tspan><tspan fill="#FFFFFF"> ~$ whoami</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.6s" fill="freeze"/>
+    </text>
+    <text x="40" y="96" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#B0B0B0">  Cybersecurity Analyst. Hiding in plain sight.</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.4s" fill="freeze"/>
+    </text>
+    <text x="40" y="122" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#FF6B00">guest@shadow</tspan><tspan fill="#FFFFFF"> ~$ cat focus.txt</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.2s" fill="freeze"/>
+    </text>
+    <text x="40" y="148" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#B0B0B0">  Red teaming / Bug bounty / Offensive security tooling</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.0000000000000004s" fill="freeze"/>
+    </text>
+    <text x="40" y="174" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#FF6B00">guest@shadow</tspan><tspan fill="#FFFFFF"> ~$ ls -la projects/</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.8000000000000003s" fill="freeze"/>
+    </text>
+    <text x="40" y="200" font-family="'Courier New',monospace" font-size="16" opacity="0" class="line">
+      <tspan fill="#B0B0B0">  recon-pipeline  secrets-scanner  vuln-scanner</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="4.6s" fill="freeze"/>
+    </text>
+
+<rect class="cursor-blink" x="40" y="213" width="9" height="16" fill="#FF6B00" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="5.4s" fill="freeze"/>
+</rect>
+</svg>

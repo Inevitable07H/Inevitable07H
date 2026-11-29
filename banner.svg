@@ -1,0 +1,146 @@
+<svg width="100%" height="320" viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="38%" r="42%">
+    <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#FF6B00" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    <animate attributeName="r" values="40%;46%;40%" dur="4.5s" repeatCount="indefinite"/>
+  </radialGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#060606"/>
+    <stop offset="100%" stop-color="#0D0D0D"/>
+  </linearGradient>
+  <style>
+    .rain { fill:#FF6B00; font-family:'Courier New',monospace; }
+    .title-base { font-family:'Courier New',monospace; font-weight:700; fill:#FFFFFF; }
+    .title-glitch1 { font-family:'Courier New',monospace; font-weight:700; fill:#FF6B00; opacity:0.85; animation:glitch1 2.6s infinite linear; }
+    .title-glitch2 { font-family:'Courier New',monospace; font-weight:700; fill:#00E5FF; opacity:0.55; animation:glitch2 2.6s infinite linear; }
+    .subtitle { font-family:'Courier New',monospace; fill:#FF9A4D; letter-spacing:2px; }
+    .cursor { fill:#FF6B00; animation:blink 1s steps(2) infinite; }
+    @keyframes glitch1 {
+      0%,100% { transform:translate(0,0); }
+      20% { transform:translate(-3px,1px); }
+      40% { transform:translate(3px,-1px); }
+      60% { transform:translate(-2px,2px); }
+      80% { transform:translate(2px,-2px); }
+    }
+    @keyframes glitch2 {
+      0%,100% { transform:translate(0,0); }
+      25% { transform:translate(3px,-2px); }
+      50% { transform:translate(-3px,1px); }
+      75% { transform:translate(2px,2px); }
+    }
+    @keyframes blink { 50% { opacity:0; } }
+  </style>
+</defs>
+
+<rect width="1000" height="320" fill="url(#bg)"/>
+
+<g opacity="0.55">
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="20" dy="0" opacity="1.00">キ</tspan><tspan x="20" dy="18" opacity="0.91">カ</tspan><tspan x="20" dy="18" opacity="0.82">カ</tspan><tspan x="20" dy="18" opacity="0.73">ウ</tspan><tspan x="20" dy="18" opacity="0.64">イ</tspan><tspan x="20" dy="18" opacity="0.55">=</tspan><tspan x="20" dy="18" opacity="0.46">ア</tspan><tspan x="20" dy="18" opacity="0.37">/</tspan><tspan x="20" dy="18" opacity="0.28">#</tspan><tspan x="20" dy="18" opacity="0.19">1</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.1s" begin="3.84s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="84" dy="0" opacity="1.00">+</tspan><tspan x="84" dy="18" opacity="0.91">|</tspan><tspan x="84" dy="18" opacity="0.82">0</tspan><tspan x="84" dy="18" opacity="0.73">=</tspan><tspan x="84" dy="18" opacity="0.64">オ</tspan><tspan x="84" dy="18" opacity="0.55">=</tspan><tspan x="84" dy="18" opacity="0.46">#</tspan><tspan x="84" dy="18" opacity="0.37">カ</tspan><tspan x="84" dy="18" opacity="0.28">%</tspan><tspan x="84" dy="18" opacity="0.19">/</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.87s" begin="0.18s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="148" dy="0" opacity="1.00">エ</tspan><tspan x="148" dy="18" opacity="0.91">#</tspan><tspan x="148" dy="18" opacity="0.82">ケ</tspan><tspan x="148" dy="18" opacity="0.73">キ</tspan><tspan x="148" dy="18" opacity="0.64">ウ</tspan><tspan x="148" dy="18" opacity="0.55">オ</tspan><tspan x="148" dy="18" opacity="0.46">ケ</tspan><tspan x="148" dy="18" opacity="0.37">イ</tspan><tspan x="148" dy="18" opacity="0.28">ア</tspan><tspan x="148" dy="18" opacity="0.19">$</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="8.48s" begin="1.67s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="212" dy="0" opacity="1.00">|</tspan><tspan x="212" dy="18" opacity="0.91">キ</tspan><tspan x="212" dy="18" opacity="0.82">1</tspan><tspan x="212" dy="18" opacity="0.73">%</tspan><tspan x="212" dy="18" opacity="0.64">=</tspan><tspan x="212" dy="18" opacity="0.55">イ</tspan><tspan x="212" dy="18" opacity="0.46">$</tspan><tspan x="212" dy="18" opacity="0.37">ア</tspan><tspan x="212" dy="18" opacity="0.28">=</tspan><tspan x="212" dy="18" opacity="0.19">ク</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="8.39s" begin="0.58s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="276" dy="0" opacity="1.00">コ</tspan><tspan x="276" dy="18" opacity="0.91">/</tspan><tspan x="276" dy="18" opacity="0.82">オ</tspan><tspan x="276" dy="18" opacity="0.73">ア</tspan><tspan x="276" dy="18" opacity="0.64">1</tspan><tspan x="276" dy="18" opacity="0.55">カ</tspan><tspan x="276" dy="18" opacity="0.46">ク</tspan><tspan x="276" dy="18" opacity="0.37">ア</tspan><tspan x="276" dy="18" opacity="0.28">カ</tspan><tspan x="276" dy="18" opacity="0.19">イ</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="7.47s" begin="4.98s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="340" dy="0" opacity="1.00">コ</tspan><tspan x="340" dy="18" opacity="0.91">エ</tspan><tspan x="340" dy="18" opacity="0.82">コ</tspan><tspan x="340" dy="18" opacity="0.73">コ</tspan><tspan x="340" dy="18" opacity="0.64">オ</tspan><tspan x="340" dy="18" opacity="0.55">キ</tspan><tspan x="340" dy="18" opacity="0.46">ア</tspan><tspan x="340" dy="18" opacity="0.37">|</tspan><tspan x="340" dy="18" opacity="0.28">エ</tspan><tspan x="340" dy="18" opacity="0.19">=</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="6.81s" begin="2.28s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="404" dy="0" opacity="1.00">$</tspan><tspan x="404" dy="18" opacity="0.91">キ</tspan><tspan x="404" dy="18" opacity="0.82">=</tspan><tspan x="404" dy="18" opacity="0.73">カ</tspan><tspan x="404" dy="18" opacity="0.64">ケ</tspan><tspan x="404" dy="18" opacity="0.55">1</tspan><tspan x="404" dy="18" opacity="0.46">カ</tspan><tspan x="404" dy="18" opacity="0.37">1</tspan><tspan x="404" dy="18" opacity="0.28">ケ</tspan><tspan x="404" dy="18" opacity="0.19">$</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.65s" begin="4.37s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="468" dy="0" opacity="1.00">/</tspan><tspan x="468" dy="18" opacity="0.91">ケ</tspan><tspan x="468" dy="18" opacity="0.82">オ</tspan><tspan x="468" dy="18" opacity="0.73">*</tspan><tspan x="468" dy="18" opacity="0.64">$</tspan><tspan x="468" dy="18" opacity="0.55">%</tspan><tspan x="468" dy="18" opacity="0.46">ウ</tspan><tspan x="468" dy="18" opacity="0.37">キ</tspan><tspan x="468" dy="18" opacity="0.28">ウ</tspan><tspan x="468" dy="18" opacity="0.19">カ</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.84s" begin="1.61s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="532" dy="0" opacity="1.00">/</tspan><tspan x="532" dy="18" opacity="0.91">#</tspan><tspan x="532" dy="18" opacity="0.82">/</tspan><tspan x="532" dy="18" opacity="0.73">$</tspan><tspan x="532" dy="18" opacity="0.64">コ</tspan><tspan x="532" dy="18" opacity="0.55">カ</tspan><tspan x="532" dy="18" opacity="0.46">ウ</tspan><tspan x="532" dy="18" opacity="0.37">+</tspan><tspan x="532" dy="18" opacity="0.28">*</tspan><tspan x="532" dy="18" opacity="0.19">ア</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="7.16s" begin="4.47s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="596" dy="0" opacity="1.00">ウ</tspan><tspan x="596" dy="18" opacity="0.91">エ</tspan><tspan x="596" dy="18" opacity="0.82">#</tspan><tspan x="596" dy="18" opacity="0.73">|</tspan><tspan x="596" dy="18" opacity="0.64">ア</tspan><tspan x="596" dy="18" opacity="0.55">$</tspan><tspan x="596" dy="18" opacity="0.46">$</tspan><tspan x="596" dy="18" opacity="0.37">|</tspan><tspan x="596" dy="18" opacity="0.28">%</tspan><tspan x="596" dy="18" opacity="0.19">+</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="8.44s" begin="4.53s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="660" dy="0" opacity="1.00">0</tspan><tspan x="660" dy="18" opacity="0.91">イ</tspan><tspan x="660" dy="18" opacity="0.82">=</tspan><tspan x="660" dy="18" opacity="0.73">キ</tspan><tspan x="660" dy="18" opacity="0.64">ケ</tspan><tspan x="660" dy="18" opacity="0.55">イ</tspan><tspan x="660" dy="18" opacity="0.46">ク</tspan><tspan x="660" dy="18" opacity="0.37">#</tspan><tspan x="660" dy="18" opacity="0.28">エ</tspan><tspan x="660" dy="18" opacity="0.19">%</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="7.21s" begin="1.51s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="724" dy="0" opacity="1.00">キ</tspan><tspan x="724" dy="18" opacity="0.91">+</tspan><tspan x="724" dy="18" opacity="0.82">エ</tspan><tspan x="724" dy="18" opacity="0.73">+</tspan><tspan x="724" dy="18" opacity="0.64">イ</tspan><tspan x="724" dy="18" opacity="0.55">ク</tspan><tspan x="724" dy="18" opacity="0.46">+</tspan><tspan x="724" dy="18" opacity="0.37">|</tspan><tspan x="724" dy="18" opacity="0.28">オ</tspan><tspan x="724" dy="18" opacity="0.19">ウ</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="7.89s" begin="0.02s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="788" dy="0" opacity="1.00">+</tspan><tspan x="788" dy="18" opacity="0.91">0</tspan><tspan x="788" dy="18" opacity="0.82">|</tspan><tspan x="788" dy="18" opacity="0.73">ケ</tspan><tspan x="788" dy="18" opacity="0.64">*</tspan><tspan x="788" dy="18" opacity="0.55">0</tspan><tspan x="788" dy="18" opacity="0.46">イ</tspan><tspan x="788" dy="18" opacity="0.37">コ</tspan><tspan x="788" dy="18" opacity="0.28">ク</tspan><tspan x="788" dy="18" opacity="0.19">カ</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.65s" begin="2.24s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="852" dy="0" opacity="1.00">ア</tspan><tspan x="852" dy="18" opacity="0.91">ア</tspan><tspan x="852" dy="18" opacity="0.82">*</tspan><tspan x="852" dy="18" opacity="0.73">ア</tspan><tspan x="852" dy="18" opacity="0.64">=</tspan><tspan x="852" dy="18" opacity="0.55">ウ</tspan><tspan x="852" dy="18" opacity="0.46">ウ</tspan><tspan x="852" dy="18" opacity="0.37">*</tspan><tspan x="852" dy="18" opacity="0.28">=</tspan><tspan x="852" dy="18" opacity="0.19">エ</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="8.51s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="916" dy="0" opacity="1.00">#</tspan><tspan x="916" dy="18" opacity="0.91">オ</tspan><tspan x="916" dy="18" opacity="0.82">=</tspan><tspan x="916" dy="18" opacity="0.73">オ</tspan><tspan x="916" dy="18" opacity="0.64">ク</tspan><tspan x="916" dy="18" opacity="0.55">$</tspan><tspan x="916" dy="18" opacity="0.46">コ</tspan><tspan x="916" dy="18" opacity="0.37">%</tspan><tspan x="916" dy="18" opacity="0.28">+</tspan><tspan x="916" dy="18" opacity="0.19">%</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="8.49s" begin="1.59s" repeatCount="indefinite"/>
+    </text>
+
+    <text class="rain" font-size="15" y="-180">
+      <tspan x="980" dy="0" opacity="1.00">ケ</tspan><tspan x="980" dy="18" opacity="0.91">0</tspan><tspan x="980" dy="18" opacity="0.82">/</tspan><tspan x="980" dy="18" opacity="0.73">=</tspan><tspan x="980" dy="18" opacity="0.64">カ</tspan><tspan x="980" dy="18" opacity="0.55">/</tspan><tspan x="980" dy="18" opacity="0.46">カ</tspan><tspan x="980" dy="18" opacity="0.37">0</tspan><tspan x="980" dy="18" opacity="0.28">ア</tspan><tspan x="980" dy="18" opacity="0.19">1</tspan>
+      <animate attributeName="y" from="-180" to="360" dur="5.9s" begin="0.73s" repeatCount="indefinite"/>
+    </text>
+</g>
+
+<circle cx="500.0" cy="118" r="115" fill="url(#glow)"/>
+
+<!-- stylized hooded silhouette -->
+<g transform="translate(445.0, 30)" fill="#0D0D0D" stroke="#FF6B00" stroke-width="2.5" opacity="0.95">
+  <path d="M55 0
+           C 20 0, 0 35, 0 70
+           C 0 95, 10 108, 18 118
+           L 8 150
+           C 40 168, 70 168, 102 150
+           L 92 118
+           C 100 108, 110 95, 110 70
+           C 110 35, 90 0, 55 0 Z"/>
+  <path d="M55 18 C 35 18, 22 38, 22 62 C 22 80, 32 92, 55 95
+           C 78 92, 88 80, 88 62 C 88 38, 75 18, 55 18 Z"
+        fill="#1A0A00" stroke="#FF6B00" stroke-width="1.5" opacity="0.9"/>
+</g>
+
+<text x="500.0" y="248" text-anchor="middle" class="title-glitch2" font-size="58">VIGHNESH</text>
+<text x="500.0" y="248" text-anchor="middle" class="title-glitch1" font-size="58">VIGHNESH</text>
+<text x="500.0" y="248" text-anchor="middle" class="title-base" font-size="58" opacity="0.92">VIGHNESH</text>
+
+<text x="500.0" y="282" text-anchor="middle" class="subtitle" font-size="17">CYBERSECURITY ANALYST // RED TEAMER // BUG BOUNTY HUNTER</text>
+
+<rect class="cursor" x="762.0" y="268" width="10" height="18"/>
+</svg>
