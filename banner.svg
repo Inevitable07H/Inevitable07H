@@ -119,26 +119,11 @@
     </text>
 </g>
 
-<circle cx="500.0" cy="118" r="115" fill="url(#glow)"/>
 
-<!-- stylized hooded silhouette -->
-<g transform="translate(445.0, 30)" fill="#0D0D0D" stroke="#FF6B00" stroke-width="2.5" opacity="0.95">
-  <path d="M55 0
-           C 20 0, 0 35, 0 70
-           C 0 95, 10 108, 18 118
-           L 8 150
-           C 40 168, 70 168, 102 150
-           L 92 118
-           C 100 108, 110 95, 110 70
-           C 110 35, 90 0, 55 0 Z"/>
-  <path d="M55 18 C 35 18, 22 38, 22 62 C 22 80, 32 92, 55 95
-           C 78 92, 88 80, 88 62 C 88 38, 75 18, 55 18 Z"
-        fill="#1A0A00" stroke="#FF6B00" stroke-width="1.5" opacity="0.9"/>
-</g>
 
-<text x="500.0" y="248" text-anchor="middle" class="title-glitch2" font-size="58">VIGHNESH</text>
-<text x="500.0" y="248" text-anchor="middle" class="title-glitch1" font-size="58">VIGHNESH</text>
-<text x="500.0" y="248" text-anchor="middle" class="title-base" font-size="58" opacity="0.92">VIGHNESH</text>
+<text x="500.0" y="150" text-anchor="middle" class="title-glitch2" font-size="58">VIGHNESH</text>
+<text x="500.0" y="150" text-anchor="middle" class="title-glitch1" font-size="58">VIGHNESH</text>
+<text x="500.0" y="150" text-anchor="middle" class="title-base" font-size="58" opacity="0.92">VIGHNESH</text>
 
 <text x="500.0" y="282" text-anchor="middle" class="subtitle" font-size="17">CYBERSECURITY ANALYST // RED TEAMER // BUG BOUNTY HUNTER</text>
 
