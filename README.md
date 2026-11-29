@@ -18,16 +18,16 @@
 
 <br>
 
-## &nbsp;⚡ About Me
+## &nbsp; About Me
 
-- 🔭 Cybersecurity Analyst at **TCS**, working on a CTO-level security project
-- 🎯 Active bug bounty hunter on **HackerOne** — recon, IDOR, and auth-bypass hunting
-- 🛠️ Building a personal arsenal of offensive security tooling — recon automation, secrets/history scanning, JWT & IDOR testers
-- 🌐 Background spans full-stack (React/Django), IoT, and Python/Java systems — security tooling is where it all converges
+-  Cybersecurity Analyst at **TCS**, working on a CTO-level security project
+-  Active bug bounty hunter on **HackerOne** — recon, IDOR, and auth-bypass hunting
+-  Building a personal arsenal of offensive security tooling — recon automation, secrets/history scanning, JWT & IDOR testers
+-  Background spans full-stack (React/Django), IoT, and Python/Java systems — security tooling is where it all converges
 
 <br>
 
-## &nbsp;🧰 Arsenal
+## &nbsp; Arsenal
 
 <div align="center">
 
@@ -63,7 +63,7 @@
 
 <br>
 
-## &nbsp;🐍 Contribution Snake
+## &nbsp; Contribution Snake
 
 <div align="center">
 <picture>
@@ -75,7 +75,7 @@
 
 <br>
 
-## &nbsp;📊 Stats
+## &nbsp; Stats
 
 <div align="center">
 
@@ -88,7 +88,7 @@
 
 <br>
 
-## &nbsp;🏆 Trophies
+## &nbsp; Trophies
 
 <div align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=Inevitable07H&theme=onedark&no-frame=true&row=1&column=7&margin-w=8"/>
@@ -96,13 +96,13 @@
 
 <br>
 
-## &nbsp;🤝 Connect
+## &nbsp; Connect
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-HERE"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>&nbsp;&nbsp;
-<a href="https://hackerone.com/YOUR-H1-HANDLE-HERE"><img src="https://img.shields.io/badge/-HackerOne-0D0D0D?style=for-the-badge&logo=hackerone&logoColor=FF6B00" height="45"/></a>&nbsp;&nbsp;
-<a href="mailto:YOUR-EMAIL-HERE"><img src="https://skillicons.dev/icons?i=gmail" height="45"/></a>
+<a href="www.linkedin.com/in/vighnesh-chejara-9b425b259"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>&nbsp;&nbsp;
+<a href="https://hackerone.com/inevitable08"><img src="https://img.shields.io/badge/-HackerOne-0D0D0D?style=for-the-badge&logo=hackerone&logoColor=FF6B00" height="45"/></a>&nbsp;&nbsp;
+<a href="mailto:Vighnesh2464004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"/></a>
 
 </div>
 
